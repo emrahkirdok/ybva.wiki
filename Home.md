@@ -1,4 +1,4 @@
- Giriş
+# Giriş
 
 Bu belge kapsamında, **Yaşam Bilimlerinde Veri Analizi** internet sitesinin durumu ve yapılacak geliştirmeler belirtilecektir.
 
