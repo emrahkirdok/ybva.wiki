@@ -1,0 +1,1 @@
+Yaşam Bilimlerinde Veri Analizi, 2023 - 2024 iterasyonu
